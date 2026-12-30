@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Technical Exposure | Likhitha DS</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <img src="images/logo.svg" alt="LD Logo">
+        <span class="brand-text">
+          <strong>Likhitha DS</strong>
+          <span>BCS504L · Web Technology Lab</span>
+        </span>
+      </a>
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="weeks.html">Weeks</a></li>
+          <li><a href="technical.html" class="active">Technical</a></li>
+          <li><a href="skills.html">Skills</a></li>
+          <li><a href="outcomes.html">Outcomes</a></li>
+          <li><a href="conclusion.html">Conclusion</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <div class="page-header">
+        <h1>Technical Exposure &amp; Tools</h1>
+        <p>Core technologies, architecture decisions, and development workflow applied in this project.</p>
+      </div>
+
+      <section class="grid-2">
+        <div class="card">
+          <h2>Frontend Architecture</h2>
+          <p>
+            Each page shares a single external stylesheet (<code>css/style.css</code>) and a scalable
+            SVG logo (<code>images/logo.svg</code>). Separating content from presentation keeps updates
+            fast and ensures visual consistency across all eight pages.
+          </p>
+          <div class="tag-list">
+            <span class="tag">HTML5 Semantics</span>
+            <span class="tag">CSS Variables</span>
+            <span class="tag">Flexbox</span>
+            <span class="tag">CSS Grid</span>
+            <span class="tag">SVG Graphics</span>
+            <span class="tag">Responsive Design</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <h2>Development Workflow</h2>
+          <ol>
+            <li>Scaffold project folders and files locally in VS Code.</li>
+            <li>Build and preview pages in a browser using local file or Live Server testing.</li>
+            <li>Track incremental changes using Git (<code>init</code>, <code>add</code>, <code>commit</code>, <code>push</code>).</li>
+            <li>Deploy the static repository directly via Vercel from GitHub.</li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>Project File Structure</h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Path</th>
+                <th>Purpose</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td><code>index.html</code></td><td>Landing page with hero overview and navigation cards.</td></tr>
+              <tr><td><code>about.html</code></td><td>Student profile, course metadata, and objectives.</td></tr>
+              <tr><td><code>weeks.html</code></td><td>Structured 4-week internship activity log.</td></tr>
+              <tr><td><code>technical.html</code></td><td>Technical stack, design choices, and file structure.</td></tr>
+              <tr><td><code>skills.html</code></td><td>Categorized technical and soft skills developed.</td></tr>
+              <tr><td><code>outcomes.html</code></td><td>Alignment with VTU Program Outcomes (POs).</td></tr>
+              <tr><td><code>conclusion.html</code></td><td>Project reflection, challenges solved, and next steps.</td></tr>
+              <tr><td><code>contact.html</code></td><td>Institution details and contact information.</td></tr>
+              <tr><td><code>css/style.css</code></td><td>Shared Plum &amp; Soft Gray theme and responsive rules.</td></tr>
+              <tr><td><code>images/logo.svg</code></td><td>Minimal vector monogram icon.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>&copy; 2026 Likhitha DS · 4PM25CS405</span>
+      <span>PES Institute of Technology and Management, Shivamogga</span>
+    </div>
+  </footer>
+</body>
+</html>
